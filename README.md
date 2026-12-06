@@ -19,7 +19,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/scroll-down.gif" width="410" alt="My neon portrait waving hello. Scroll down to see my activity." />
+  <img src="assets/adil-coder.gif" width="104" alt="Adil at his laptop, smiling and giving a peace sign" /><br />
+  <sub>Scroll down to see my activity ↓</sub>
 </p>
 
 <!-- ADIL307_FEATURE_GRID_START -->
