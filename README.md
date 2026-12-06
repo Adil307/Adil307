@@ -18,7 +18,10 @@
   <img src="https://komarev.com/ghpvc/?username=Adil307&amp;label=Profile%20Views&amp;color=8b5cf6&amp;style=for-the-badge" alt="Public profile views counter" />
 </p>
 
-<br />
+<p align="center">
+  <img src="assets/scroll-down.gif" width="120" alt="Animated coding celebration" /><br />
+  <strong>Scroll down to see my activity ↓</strong>
+</p>
 
 <!-- ADIL307_FEATURE_GRID_START -->
 <div align="center">
