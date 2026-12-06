@@ -123,23 +123,18 @@ A rate-limiter policy of **100 requests per user per rolling 60 seconds** passed
 ### Live GitHub stats and contribution charts
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Adil307&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8b5cf6&amp;icon_color=22d3ee&amp;text_color=c9d1d9&amp;rank_icon=github" alt="GitHub account statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adil307&amp;theme=tokyonight" alt="GitHub profile summary statistics" />
   <img width="49%" src="https://streak-stats.demolab.com?user=Adil307&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8b5cf6&amp;fire=22d3ee&amp;currStreakLabel=c9d1d9" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adil307&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8b5cf6&amp;text_color=c9d1d9" alt="Languages from GitHub Readme Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Adil307&amp;theme=tokyonight" alt="Repositories by language" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Adil307&amp;theme=tokyonight" alt="Productive hours, from publicly accessible GitHub activity" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Adil307&amp;theme=tokyonight" alt="Repositories by language" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adil307&amp;theme=tokyonight" alt="Languages by public commits" />
-</p>
-
-<p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adil307&amp;theme=tokyonight" alt="GitHub profile details chart" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adil307&amp;theme=tokyonight" alt="GitHub profile summary statistics" />
 </p>
 
 <p align="center">
