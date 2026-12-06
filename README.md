@@ -10,9 +10,15 @@
 
   <img src="assets/hero-neon.png" alt="Muhammad Adil in a navy suit on a dark neon magenta developer banner. Hello, I'm Muhammad Adil. Building practical software and AI systems." width="100%" />
 
+  <br />
+  <strong>Software Developer · Python &amp; .NET · Applied AI Engineering</strong>
 </div>
 
-I’m **Muhammad Adil**, a software developer working with Python, .NET and applied AI. I founded **AxiomBraid** to help developers inspect data quality, and **MDCoreX** is my doctor-supervised clinical decision-support research project. I’m also Founder and Chairman of **Smile of Tomorrow** and **GLCS**, where we help students learn together.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Adil307&amp;label=Profile%20Views&amp;color=8b5cf6&amp;style=for-the-badge" alt="Public profile views counter" />
+</p>
+
+<br />
 
 <!-- ADIL307_FEATURE_GRID_START -->
 <div align="center">
@@ -28,19 +34,12 @@ I’m **Muhammad Adil**, a software developer working with Python, .NET and appl
   <a href="https://github.com/Adil307/AxiomBraid"><img src="assets/axiombraid.png" width="49%" alt="AxiomBraid — explainable data quality toolkit for Python. Click to explore project." /></a>
   <a href="https://glcs-global-community.adil-545.workers.dev/"><img src="assets/glcs.png" width="49%" alt="GLCS — Global Learning Community for Students. Click to visit the community." /></a>
 </p>
-| Project | What you can explore |
-| --- | --- |
-| [AxiomBraid](https://github.com/Adil307/AxiomBraid) | Inspect a Python toolkit for explaining data quality issues. |
-| [Intelligent API Rate Limiter](https://github.com/Adil307/Intelligent-API-Rate-Limiter) | See how a shared Redis quota behaves when two FastAPI instances receive requests. |
-| [HeatShield AI](https://github.com/Adil307/HeatShield-AI) | Explore how the project explains urban heat risk. |
-| [GLCS](https://glcs-global-community.adil-545.workers.dev/) | Find student learning opportunities and scholarships through the community I chair. |
-
 <!-- ADIL307_FEATURE_GRID_END -->
 
 ## 01 / About Me
 
 <div align="center">
-  <img src="assets/developer-pass.svg" width="100%" alt="My developer pass swings gently from its lanyard and settles" />
+  <img src="assets/animated-id-v2.gif" width="100%" alt="Animated hanging neon developer ID card for Muhammad Adil. A mouse pointer pulls the lanyard card down, releases it, and it swings gently back. On the left: .NET development, Python, AI, machine learning and data analysis." />
 </div>
 
 I work across **.NET full-stack development, Python, applied AI, data analysis and machine learning**. I build practical software, research tools and open-source projects with an emphasis on reliability, clear reasoning and measurable results.
@@ -121,14 +120,7 @@ A rate-limiter policy of **100 requests per user per rolling 60 seconds** passed
 
 <sub>Self-generated charts update from public GitHub API data approximately every six hours. Language charts count primary repository languages, not proficiency. The self-generated update timeline tracks last-push timestamps, not the contribution calendar.</sub>
 
-### Contribution activity
-
-<img src="assets/contributions-live.svg" width="100%" alt="Active days per week over the past year, drawn from my GitHub contribution calendar" />
-
-Each point counts the days with contributions in a seven-day period. The chart shows when I was active, even when the number of contributions on those days varied.
-
-<details>
-<summary>Explore more GitHub activity</summary>
+### Live GitHub stats and contribution charts
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adil307&amp;theme=tokyonight" alt="GitHub profile summary statistics" />
@@ -148,7 +140,7 @@ Each point counts the days with contributions in a seven-day period. The chart s
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adil307&amp;theme=tokyonight" alt="GitHub contributions over the past year" />
 </p>
 
-</details>
+<sub>Third-party cards may be cached, rate-limited, or temporarily unavailable; their figures may differ because providers use different definitions and data scopes. Self-generated charts above remain the primary fallback.</sub>
 
 ## 06 / GitHub Milestones
 
@@ -164,7 +156,7 @@ Each point counts the days with contributions in a seven-day period. The chart s
   <img src="assets/snake-live.svg" width="100%" alt="Contribution snake animation, updated by GitHub Actions" />
 </p>
 
-<sub>The snake follows cells from my contribution calendar. GitHub Actions refreshes the animation every 12 hours.</sub>
+<sub>The local SVG starts with a readable placeholder. After the first successful **Generate Snake** workflow run, it becomes an animated contribution snake, refreshed every 12 hours.</sub>
 
 ## 08 / Engineering Highlights
 
@@ -174,7 +166,7 @@ Each point counts the days with contributions in a seven-day period. The chart s
   <img alt="Evidence based AI" src="https://img.shields.io/badge/APPLIED_AI-Evidence_Grounded-198f88?style=for-the-badge" />
 </p>
 
-
+These badges are **engineering project highlights** rather than GitHub-awarded trophies. The GitHub Trophies section above is generated independently by a third-party service.
 
 ---
 
