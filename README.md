@@ -19,8 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/scroll-down.gif" width="120" alt="Animated coding celebration" /><br />
-  <strong>Scroll down to see my activity ↓</strong>
+  <img src="assets/scroll-down.gif" width="410" alt="My neon portrait waving hello. Scroll down to see my activity." />
 </p>
 
 <!-- ADIL307_FEATURE_GRID_START -->
