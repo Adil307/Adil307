@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Adil’s developer pass</title>
+<desc id="desc">A metal clip holds a developer pass by its strap. The pass swings gently from the pin and comes to rest.</desc>
+<defs>
+  <radialGradient id="desk" cx=".77" cy=".23" r=".91"><stop stop-color="#354859"/><stop offset=".52" stop-color="#192835"/><stop offset="1" stop-color="#101923"/></radialGradient>
+  <linearGradient id="metal" x2="1" y2=".3"><stop stop-color="#74848f"/><stop offset=".25" stop-color="#eff5fa"/><stop offset=".54" stop-color="#8296a5"/><stop offset=".8" stop-color="#e2ebed"/><stop offset="1" stop-color="#647887"/></linearGradient>
+  <linearGradient id="card" x2=".9" y2="1"><stop stop-color="#f1f1dc"/><stop offset=".66" stop-color="#dfdeca"/><stop offset="1" stop-color="#bbbda9"/></linearGradient>
+  <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#30766f"/><path d="M-1 1l5 5m0-5 5 5" stroke="#50998c" stroke-width=".8"/></pattern>
+  <filter id="blur" x="-.3" y="-.3" width="1.7" height="1.7"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<style>
+text{font-family:system-ui,sans-serif}
+.pass{transform-origin:606px 20px;transform:rotate(2deg)}
+@media (prefers-reduced-motion:no-preference){
+.pass{animation:settle 4.8s ease-in-out both}
+@keyframes settle{0%{transform:rotate(-10deg)}17%{transform:rotate(8deg)}34%{transform:rotate(-2.5deg)}51%{transform:rotate(4.7deg)}68%{transform:rotate(.6deg)}84%{transform:rotate(2.6deg)}100%{transform:rotate(2deg)}}
+}
+</style>
+<rect width="840" height="310" rx="17" fill="url(#desk)"/>
+<path d="M42 84h35" stroke="#78d9c3" stroke-width="3"/>
+<text x="40" y="130" font-size="34" font-weight="650" fill="#f3f5ec">Muhammad Adil</text>
+<text x="42" y="167" font-size="20" fill="#bed0cf">Software developer and founder</text>
+<text x="42" y="211" font-size="16" fill="#92abae">Python · .NET · Applied AI</text>
+<g class="pass">
+  <rect x="504" y="119" width="228" height="162" rx="14" fill="#070e15" opacity=".6" filter="url(#blur)"/>
+  <path d="M596 17l4 64 13 1 6-65z" fill="url(#weave)" stroke="#193f40"/>
+  <rect x="597" y="75" width="20" height="9" rx="2" fill="url(#metal)"/>
+  <path d="M606 82v10q-8 4-5 13q3 7 10 2q6-6-1-15" fill="none" stroke="url(#metal)" stroke-width="4"/>
+  <rect x="492" y="104" width="228" height="162" rx="12" fill="url(#card)" stroke="#fafae9"/>
+  <rect x="590" y="110" width="32" height="5" rx="2.5" fill="#31414a"/>
+  <path d="M607 102v10" stroke="url(#metal)" stroke-width="4"/>
+  <rect x="510" y="132" width="50" height="50" rx="8" fill="#174a48"/>
+  <text x="535" y="165" text-anchor="middle" font-size="21" font-weight="700" fill="#eaf1dc">MA</text>
+  <text x="573" y="151" font-size="12" letter-spacing="1" fill="#37504e">DEVELOPER</text>
+  <text x="573" y="173" font-size="16" font-weight="650" fill="#182f32">@Adil307</text>
+  <path d="M510 198h192" stroke="#9ca99e"/>
+  <text x="510" y="227" font-size="22" font-weight="650" fill="#1b3537">Muhammad Adil</text>
+  <text x="511" y="249" font-size="13" fill="#415852">Engineering &amp; community</text>
+</g>
+<circle cx="606" cy="20" r="7" fill="url(#metal)" stroke="#53636b"/><path d="M603 22l6-4" stroke="#526069" stroke-width="1.6"/>
+</svg>
