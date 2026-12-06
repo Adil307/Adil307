@@ -134,11 +134,10 @@ A rate-limiter policy of **100 requests per user per rolling 60 seconds** passed
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adil307&amp;theme=tokyonight" alt="Languages by public commits" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adil307&amp;theme=tokyonight" alt="GitHub profile details chart" />
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adil307&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=8b5cf6&amp;point=22d3ee&amp;area=true&amp;hide_border=true" alt="Contribution activity graph" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adil307&amp;theme=tokyonight" alt="GitHub contributions over the past year" />
 </p>
 
 <sub>Third-party cards may be cached, rate-limited, or temporarily unavailable; their figures may differ because providers use different definitions and data scopes. Self-generated charts above remain the primary fallback.</sub>
