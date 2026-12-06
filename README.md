@@ -42,7 +42,7 @@
 ## 01 / About Me
 
 <div align="center">
-  <img src="assets/animated-id-v2.gif" width="100%" alt="Animated hanging neon developer ID card for Muhammad Adil. A mouse pointer pulls the lanyard card down, releases it, and it swings gently back. On the left: .NET development, Python, AI, machine learning and data analysis." />
+  <img src="assets/animated-id-v2.gif" width="100%" alt="Full-Stack Developer &amp; AI Engineer. Animated hanging neon developer ID card for Muhammad Adil. A mouse pointer pulls the lanyard card down, releases it, and it swings gently back. On the left: .NET development, Python, AI, machine learning and data analysis." />
 </div>
 
 I work across **.NET full-stack development, Python, applied AI, data analysis and machine learning**. I build practical software, research tools and open-source projects with an emphasis on reliability, clear reasoning and measurable results.
